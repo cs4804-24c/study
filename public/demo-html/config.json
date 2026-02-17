@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/revisit-studies/study/v2.3.2/src/parser/StudyConfigSchema.json",
   "studyMetadata": {
-    "title": "HTML as a Stimulus",
+    "title": "HTML as a Stimuli",
     "version": "pilot",
     "authors": [
       "The reVISit Team"
